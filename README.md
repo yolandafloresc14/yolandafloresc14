@@ -36,7 +36,5 @@ Experiencia en migración y unificación de bases de datos, optimización SQL, r
 
 ## Contacto
 
-Reemplaza los enlaces de ejemplo por tu perfil de LinkedIn y tu correo electrónico.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yolanda-flores-chavesta-b84410305)
 [![Correo electrónico](https://img.shields.io/badge/Correo_electrónico-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
