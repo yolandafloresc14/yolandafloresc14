@@ -57,13 +57,6 @@ Mi experiencia incluye migración y unificación de bases de datos, optimizació
 
 ---
 
-## Estadísticas de GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yolandafloresc14&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yolandafloresc14&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ## Enfoque profesional
 
 - Análisis y transformación de datos.
@@ -72,8 +65,3 @@ Mi experiencia incluye migración y unificación de bases de datos, optimizació
 - Desarrollo de dashboards y reportes en Power BI.
 - Desarrollo frontend y backend.
 - Trabajo colaborativo con Git y GitHub.
-
-## Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yolanda_Flores-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yolanda-flores-chavesta-b84410305)
-[![GitHub](https://img.shields.io/badge/GitHub-yolandafloresc14-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yolandafloresc14)
